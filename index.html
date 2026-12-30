@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MugNMaple | Gifts with attitude</title>
@@ -15,6 +15,10 @@
 <meta name="theme-color" content="#faf3e3">
 <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cinema.css">
+<script defer src="vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
+<script defer src="vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+<script defer src="cinema.js"></script>
 </head>
 <body>
 
@@ -22,6 +26,7 @@
   <a class="brand" href="#top"><img src="logo.png" alt="" width="44" height="44"><span>MugNMaple</span></a>
   <nav>
     <a href="#shop">Shop</a>
+    <a href="#shorts">Shorts</a>
     <a href="#about">About</a>
     <a href="#honest">Good to know</a>
     <a href="#follow">Follow</a>
@@ -30,6 +35,7 @@
 </header>
 
 <main id="top">
+  <div class="stage">
   <section class="hero">
     <div class="pitch">
       <p class="eyebrow">Mugs, tees &amp; photo books</p>
@@ -37,13 +43,15 @@
       <p class="lead">For besties, cat lovers &amp; coffee people who are &ldquo;fine.&rdquo; (They're not.)</p>
       <p class="actions"><a class="btn" href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">Shop on Etsy</a> <a class="btn ghost" href="#grouch">Meet the grouch</a></p>
       <p class="note">Made to order &middot; Free US shipping on mugs &amp; tees &middot; Checkout on Etsy</p>
+      <button class="motion" type="button" hidden>Pause videos</button>
     </div>
     <div class="collage">
+      <a class="screen" href="https://www.youtube.com/shorts/dYytHF1omoA" rel="noopener noreferrer" data-short="short-city" data-video="shorts/hero.mp4"><img src="shorts/hero.jpg" alt="A couple by a window, holding the Grouchy Cat mug" width="576" height="1024"><span class="cue">Watch with sound</span></a>
       <a class="snap one" href="https://www.etsy.com/listing/4644541681" rel="noopener noreferrer"><img src="cat-mug.jpg" alt="Grouchy black cat mug" width="800" height="800"><span>the grouch mug</span></a>
       <a class="snap two" href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer"><img src="cat-tee.jpg" alt="Grouchy black cat t-shirt" width="800" height="800"><span>the grouch tee</span></a>
-      <p class="sticker" aria-hidden="true">Ready to<br>order now</p>
     </div>
   </section>
+  </div>
 
   <div class="ticker" aria-hidden="true"><div><span>Gifts with attitude</span><span>Besties. Coffee. Zero drama.</span><span>Made to order</span><span>Free US shipping on mugs &amp; tees</span><span>Gifts with attitude</span><span>Besties. Coffee. Zero drama.</span><span>Made to order</span><span>Free US shipping on mugs &amp; tees</span></div></div>
 
@@ -115,6 +123,48 @@
     </div>
   </section>
 
+  <section id="shorts" class="shorts">
+    <div class="shorts-head">
+      <h2>Our shorts</h2>
+      <button class="motion" type="button" hidden>Pause videos</button>
+      <p>The same little films we post on TikTok, Instagram, Facebook and YouTube. Tap one to watch it, then find what's in it on Etsy.</p>
+    </div>
+    <ul class="reel">
+      <li id="short-city">
+        <a class="screen" href="https://www.youtube.com/shorts/dYytHF1omoA" rel="noopener noreferrer" data-short="short-city" data-video="shorts/city-day.mp4"><img src="shorts/city-day.jpg" alt="Emma and Jack crossing a city street, Jack in the Grouchy Cat tee" loading="lazy" width="576" height="1024"><span class="cue">Watch with sound</span></a>
+        <div>
+          <h3>A day in the city with Emma &amp; Jack</h3>
+          <p>Coffee, a long walk, one unimpressed cat and a rooftop. Everything they carry is in the shop.</p>
+          <ul class="picks"><li><a href="https://www.etsy.com/listing/4644541681" rel="noopener noreferrer" aria-label="Grouchy Cat mug on Etsy">Grouchy Cat mug</a></li><li><a href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer" aria-label="Grouchy Cat tee on Etsy">Grouchy Cat tee</a></li><li><a href="https://www.etsy.com/listing/4649313052" rel="noopener noreferrer" aria-label="Galentine's mug on Etsy">Galentine's mug</a></li><li><a href="https://www.etsy.com/listing/4644546417" rel="noopener noreferrer" aria-label="Galentine's tee on Etsy">Galentine's tee</a></li><li><a href="https://www.etsy.com/listing/4651508013" rel="noopener noreferrer" aria-label="Photo book on Etsy">Photo book</a></li></ul>
+        </div>
+      </li>
+      <li id="short-love">
+        <a class="screen" href="https://www.youtube.com/shorts/KMmspXFst44" rel="noopener noreferrer" data-short="short-love" data-video="shorts/love-story.mp4"><img src="shorts/love-story.jpg" alt="A woman smiling as she opens a photo book titled Our Love Story" loading="lazy" width="576" height="1024"><span class="cue">Watch with sound</span></a>
+        <div>
+          <h3>He took one photo</h3>
+          <p>Months later, it was a gift: a hardcover book with their photo, names and year on the cover.</p>
+          <ul class="picks"><li><a href="https://www.etsy.com/listing/4651508013" rel="noopener noreferrer" aria-label="Photo book on Etsy">Photo book</a></li></ul>
+        </div>
+      </li>
+      <li id="short-tee">
+        <a class="screen" href="https://www.tiktok.com/@mugnmapleofficial/video/7722373738653633806" rel="noopener noreferrer" data-short="short-tee" data-video="shorts/grouchy-tee.mp4"><img src="shorts/grouchy-tee.jpg" alt="White t-shirt with the grouchy black cat" loading="lazy" width="576" height="1024"><span class="cue">Watch with sound</span></a>
+        <div>
+          <h3>For people who are &ldquo;fine&rdquo;</h3>
+          <p>They're not. The Grouchy Cat tee says it for them.</p>
+          <ul class="picks"><li><a href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer" aria-label="Grouchy Cat tee on Etsy">Grouchy Cat tee</a></li></ul>
+        </div>
+      </li>
+      <li id="short-puzzle">
+        <a class="screen" href="https://www.youtube.com/shorts/R8B4MV62rs4" rel="noopener noreferrer" data-short="short-puzzle" data-video="shorts/heart-puzzle.mp4"><img src="shorts/heart-puzzle.jpg" alt="A couple's photo made into a heart-shaped puzzle" loading="lazy" width="576" height="1024"><span class="cue">Watch with sound</span></a>
+        <div>
+          <h3>Your photo, as a heart puzzle</h3>
+          <p>253 pieces and a gift box. This one is coming soon, so you can't order it yet.</p>
+          <ul class="picks"><li><a href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">Visit the Etsy shop</a></li></ul>
+        </div>
+      </li>
+    </ul>
+  </section>
+
   <section id="about" class="about">
     <h2>About MugNMaple</h2>
     <p>MugNMaple is a small shop making funny, cozy, giftable things: mugs, tees, photo books and more on the way. Every piece is made to order, so nothing sits in a warehouse waiting for you.</p>
@@ -125,7 +175,7 @@
   <section id="honest" class="honest">
     <h2>Good to know</h2>
     <ul>
-      <li><strong>Our ideas, made with AI help.</strong> The inspiration and ideas behind our designs are original to us. The grouchy black cat artwork was created with AI tools. The Galentine's Day badge is original typography. Some lifestyle photos, and the couple in our sample photo book, were also made with AI.</li>
+      <li><strong>Our ideas, made with AI help.</strong> The inspiration and ideas behind our designs are original to us. The grouchy black cat artwork was created with AI tools. The Galentine's Day badge is original typography. Some lifestyle photos, and the couple in our sample photo book, were also made with AI. Emma and Jack, the couple in our shorts, are made-up characters created with AI, not real customers.</li>
       <li><strong>Made to order.</strong> Items are printed after you order through our print partner, so allow time for production and shipping.</li>
       <li><strong>No fake reviews.</strong> We're a new shop. Any review you see on Etsy came from a real customer, and we'll never pay for or invent one.</li>
       <li><strong>Buy safely on Etsy.</strong> This site doesn't take payments or collect any personal information. All checkout, returns and support go through Etsy.</li>
@@ -148,6 +198,17 @@
 <footer>
   <p>&copy; 2026 MugNMaple. All rights reserved &middot; Sold on Etsy &middot; No tracking, no cookies on this site.</p>
 </footer>
+
+<dialog class="player" aria-labelledby="player-title">
+  <div class="player-in">
+    <video controls playsinline></video>
+    <div>
+      <h2 id="player-title">Short</h2>
+      <ul class="picks"></ul>
+      <button class="motion close" type="button">Close</button>
+    </div>
+  </div>
+</dialog>
 
 </body>
 </html>
