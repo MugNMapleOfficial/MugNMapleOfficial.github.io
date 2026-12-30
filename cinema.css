@@ -10,6 +10,7 @@
 .stage .collage{aspect-ratio:auto;height:min(660px,calc(100svh - 150px));min-height:480px}
 .ticker{background:var(--orange-d)}
 .ticker span::after{color:#ffd9c7}
+.still .ticker div{animation-play-state:paused}
 
 .screen{position:relative;display:block;aspect-ratio:9/16;overflow:hidden;border-radius:14px;background:#120b09;color:#fff;box-shadow:0 26px 60px rgba(0,0,0,.45)}
 .screen img,.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}

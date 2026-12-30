@@ -25,7 +25,8 @@
         v.play().catch(function () {});
       } else if (v) v.pause();
     });
-    toggles.forEach(function (t) { t.textContent = playing ? 'Pause videos' : 'Play videos'; });
+    root.classList.toggle('still', !playing);
+    toggles.forEach(function (t) { t.textContent = playing ? 'Pause motion' : 'Play motion'; });
   }
   var seen = new IntersectionObserver(function (es) {
     es.forEach(function (e) { visible[e.isIntersecting ? 'add' : 'delete'](e.target); });
