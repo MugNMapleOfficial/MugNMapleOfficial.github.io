@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mugnmapleofficial.github.io/sitemap.xml

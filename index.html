@@ -5,33 +5,179 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; script-src 'self'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MugNMaple | Gifts with attitude</title>
-<meta name="description" content="Funny mugs, tees & personalized photo books for besties, couples, cat lovers & coffee people. Made to order, sold on Etsy.">
+<title>Black Cat Mugs, Galentine's Gifts &amp; Couples Photo Books | MugNMaple</title>
+<meta name="description" content="Funny black cat mugs and tees, Galentine's Day gifts for besties, and personalized couples photo books. Made to order, with secure checkout on Etsy.">
+<link rel="canonical" href="https://mugnmapleofficial.github.io/">
 <meta property="og:title" content="MugNMaple | Gifts with attitude">
 <meta property="og:description" content="Funny mugs, tees & personalized photo books for besties, couples, cat lovers & coffee people.">
-<meta property="og:image" content="https://mugnmapleofficial.github.io/cat-mug.jpg">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://mugnmapleofficial.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The grouchy cat mug, the Our Love Story photo book and the Galentine's mug">
 <meta property="og:url" content="https://mugnmapleofficial.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#faf3e3">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="leaf.png">
+<link rel="apple-touch-icon" href="leaf.png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="cinema.css">
+<link rel="stylesheet" href="shop.css">
 <script defer src="vendor/gsap.min.js" integrity="sha384-3vCAhD+a3BOliP3QqjQINn6ZWiZxoqu0WFxX5ZQZgqekDZuSb1mJBrrLMmu94H8f"></script>
 <script defer src="vendor/ScrollTrigger.min.js" integrity="sha384-H2WL1iy/jKQQ7MTHU2hskZKNHTYWWD/KgKE1vCNnaWY8An2ESTh23KN/fTp8XS3j"></script>
+<script defer src="shop.js"></script>
 <script defer src="cinema.js"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://mugnmapleofficial.github.io/#shop",
+   "name": "MugNMaple",
+   "url": "https://mugnmapleofficial.github.io/",
+   "logo": "https://mugnmapleofficial.github.io/logo.png",
+   "sameAs": [
+    "https://www.etsy.com/shop/MugNMaple",
+    "https://www.pinterest.com/mugnmaplesupport/",
+    "https://www.instagram.com/mugnmapleofficial/",
+    "https://www.tiktok.com/@mugnmapleofficial",
+    "https://www.youtube.com/@MugNMaple"
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Product",
+      "name": "Personalized Couples Photo Book",
+      "url": "https://mugnmapleofficial.github.io/#photo-book",
+      "image": "https://mugnmapleofficial.github.io/photo-book.jpg",
+      "description": "Your names, your year and up to 10 of your photos, in a hardcover they can keep on the shelf.",
+      "brand": {
+       "@type": "Brand",
+       "name": "MugNMaple"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "39.99",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "url": "https://www.etsy.com/listing/4651508013"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Product",
+      "name": "Grouchy Black Cat Anti-Valentine's Mug",
+      "url": "https://mugnmapleofficial.github.io/#cat-mug",
+      "image": "https://mugnmapleofficial.github.io/cat-mug.jpg",
+      "description": "Funny broken-heart cat for single, sarcastic, coffee-loving cat people.",
+      "brand": {
+       "@type": "Brand",
+       "name": "MugNMaple"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "24.99",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "url": "https://www.etsy.com/listing/4644541681"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Product",
+      "name": "Grouchy Black Cat Tee",
+      "url": "https://mugnmapleofficial.github.io/#cat-tee",
+      "image": "https://mugnmapleofficial.github.io/cat-tee.jpg",
+      "description": "Soft unisex tee for cat people with a grumpy streak. In white or black.",
+      "brand": {
+       "@type": "Brand",
+       "name": "MugNMaple"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "33.99",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "url": "https://www.etsy.com/listing/4644537348"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Product",
+      "name": "Galentine's Day Mug",
+      "url": "https://mugnmapleofficial.github.io/#galentine-mug",
+      "image": "https://mugnmapleofficial.github.io/galentine-mug.jpg",
+      "description": "Besties. Coffee. Zero drama. A gift for your favorite person.",
+      "brand": {
+       "@type": "Brand",
+       "name": "MugNMaple"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "24.99",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "url": "https://www.etsy.com/listing/4649313052"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Product",
+      "name": "Galentine's Day Tee",
+      "url": "https://mugnmapleofficial.github.io/#galentine-tee",
+      "image": "https://mugnmapleofficial.github.io/galentine-tee.jpg",
+      "description": "Matching-friends energy for girls' night, brunch or the office.",
+      "brand": {
+       "@type": "Brand",
+       "name": "MugNMaple"
+      },
+      "offers": {
+       "@type": "Offer",
+       "price": "33.99",
+       "priceCurrency": "USD",
+       "availability": "https://schema.org/InStock",
+       "url": "https://www.etsy.com/listing/4644546417"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
+<p class="deadline" data-until="2027-01-29" hidden>Valentine's gift? <strong>Order by Friday, January 29</strong> so it can reach you in time (US).</p>
+
 <header class="top">
-  <a class="brand" href="#top"><img src="logo.png" alt="" width="44" height="44"><span>MugNMaple</span></a>
-  <nav>
-    <a href="#shop">Shop</a>
+  <a class="brand" href="#top"><img src="leaf.png" alt="" width="40" height="40"><span>MugNMaple</span></a>
+  <nav aria-label="Main">
+    <a href="#grouch">Cat people</a>
+    <a href="#galentine">Besties</a>
+    <a href="#love">Couples</a>
     <a href="#shorts">Shorts</a>
-    <a href="#about">About</a>
-    <a href="#honest">Good to know</a>
-    <a href="#follow">Follow</a>
-    <a class="btn small" href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">Etsy shop</a>
+    <a href="#questions">Help</a>
   </nav>
+  <a class="btn small" href="https://mugnmaple.etsy.com/" rel="noopener noreferrer">Etsy shop</a>
 </header>
 
 <main id="top">
@@ -41,7 +187,7 @@
       <p class="eyebrow">Mugs, tees &amp; photo books</p>
       <h1>Gifts with <em>attitude.</em></h1>
       <p class="lead">For besties, cat lovers &amp; coffee people who are &ldquo;fine.&rdquo; (They're not.)</p>
-      <p class="actions"><a class="btn" href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">Shop on Etsy</a> <a class="btn ghost" href="#grouch">Meet the grouch</a></p>
+      <p class="actions"><a class="btn" href="#shop">See the gifts</a> <a class="btn ghost" href="https://mugnmaple.etsy.com/" rel="noopener noreferrer">Visit Etsy shop</a></p>
       <p class="note">Made to order &middot; Free US shipping on mugs &amp; tees &middot; Checkout on Etsy</p>
       <button class="motion" type="button" hidden>Pause motion</button>
     </div>
@@ -55,71 +201,97 @@
 
   <div class="ticker" aria-hidden="true"><div><span>Gifts with attitude</span><span>Besties. Coffee. Zero drama.</span><span>Made to order</span><span>Free US shipping on mugs &amp; tees</span><span>Gifts with attitude</span><span>Besties. Coffee. Zero drama.</span><span>Made to order</span><span>Free US shipping on mugs &amp; tees</span></div></div>
 
-  <section id="shop" class="band love">
-    <div class="wrap">
-      <h2>Your Love Story, in a Book</h2>
-      <p class="sub"><strong>New:</strong> a hardcover made from your own photos.</p>
-      <div class="grid two">
-      <article class="card">
-        <a class="shot" href="https://www.etsy.com/listing/4651508013" rel="noopener noreferrer"><img src="photo-book.jpg" alt="Hardcover photo book titled Our Love Story with a couple's photo on the cover" loading="lazy" width="800" height="800"><img class="swap" src="photo-book-2.jpg" alt="" loading="lazy" width="800" height="800"></a>
-        <div class="body">
-          <h3>Personalized Couples Photo Book</h3>
-          <p>Your names, your year and up to 10 of your photos. 11 x 8.5 inches, 24 pages, glossy or matte cover.</p>
-          <div class="buy"><p class="price">$39.99<span>plus shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4651508013" rel="noopener noreferrer" aria-label="View Personalized Couples Photo Book on Etsy">View on Etsy</a></div>
-        </div>
-      </article>
-      </div>
-    </div>
+  <section id="shop" class="finder">
+    <h2>Who's the gift for?</h2>
+    <ul>
+      <li><a href="#grouch"><img src="cat-mug-2.jpg" alt="" width="800" height="800"><span><strong>A cat person</strong>Mug and tee from $24.99</span></a></li>
+      <li><a href="#galentine"><img src="galentine-mug-4.jpg" alt="" width="800" height="800"><span><strong>Your bestie</strong>Mug and tee from $24.99</span></a></li>
+      <li><a href="#love"><img src="photo-book-2.jpg" alt="" width="800" height="800"><span><strong>Your other half</strong>Photo book, $39.99</span></a></li>
+    </ul>
   </section>
 
   <section id="grouch" class="band cat">
     <div class="wrap">
       <h2>The Grouchy Cat</h2>
-      <p class="sub">Broken heart, zero patience. All items are <strong>available to order now</strong>.</p>
+      <p class="sub">Broken heart, zero patience.</p>
       <div class="grid two">
-      <article class="card">
-        <a class="shot" href="https://www.etsy.com/listing/4644541681" rel="noopener noreferrer"><img src="cat-mug.jpg" alt="White coffee mug with a grouchy black cat holding a broken heart" loading="lazy" width="800" height="800"><img class="swap" src="cat-mug-2.jpg" alt="" loading="lazy" width="800" height="800"></a>
+      <article class="card" id="cat-mug">
+        <div class="shots"><a class="strip" href="https://www.etsy.com/listing/4644541681" rel="noopener noreferrer"><img src="cat-mug.jpg" alt="White coffee mug with a grouchy black cat holding a broken heart" loading="lazy" width="800" height="800"><img src="cat-mug-2.jpg" alt="The cat mug on a table next to a real black cat" loading="lazy" width="800" height="800"><img src="cat-mug-3.jpg" alt="A hand holding the cat mug by a red sofa" loading="lazy" width="800" height="800"><img src="cat-mug-4.jpg" alt="The cat mug in red gift paper beside a gift box" loading="lazy" width="800" height="800"></a></div>
         <div class="body">
           <h3>Grouchy Black Cat Anti-Valentine's Mug</h3>
           <p>Funny broken-heart cat for single, sarcastic, coffee-loving cat people.</p>
-          <div class="buy"><p class="price">$24.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4644541681" rel="noopener noreferrer" aria-label="View Grouchy Black Cat Anti-Valentine's Mug on Etsy">View on Etsy</a></div>
+          <details><summary>Sizes &amp; details</summary><ul><li>White ceramic</li><li>11 oz $24.99, 15 oz $26.99</li><li>Microwave and dishwasher safe</li></ul></details>
+          <div class="buy"><p class="price">$24.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4644541681" rel="noopener noreferrer" aria-label="Buy Grouchy Black Cat Anti-Valentine's Mug on Etsy">Buy on Etsy</a></div>
         </div>
       </article>
-      <article class="card">
-        <a class="shot" href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer"><img src="cat-tee.jpg" alt="White t-shirt with a grouchy black cat holding a broken heart" loading="lazy" width="800" height="800"><img class="swap" src="cat-tee-2.jpg" alt="" loading="lazy" width="800" height="800"></a>
+      <article class="card" id="cat-tee">
+        <div class="shots"><a class="strip" href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer"><img src="cat-tee.jpg" alt="White t-shirt with a grouchy black cat holding a broken heart" loading="lazy" width="800" height="800"><img src="cat-tee-2.jpg" alt="The cat tee folded in a gift box with red ribbon" loading="lazy" width="800" height="800"><img src="cat-tee-3.jpg" alt="A woman in the cat tee sitting beside a black cat" loading="lazy" width="800" height="800"><img src="cat-tee-4.jpg" alt="Two friends laughing on a sofa in matching cat tees" loading="lazy" width="800" height="800"></a></div>
         <div class="body">
           <h3>Grouchy Black Cat Tee</h3>
           <p>Soft unisex tee for cat people with a grumpy streak. In white or black.</p>
-          <div class="buy"><p class="price">$33.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer" aria-label="View Grouchy Black Cat Tee on Etsy">View on Etsy</a></div>
+          <details><summary>Sizes &amp; details</summary><ul><li>White or black, sizes S to 3XL, all one price</li><li>Bella+Canvas 3001, unisex crewneck</li><li>Machine wash cold, tumble dry low</li></ul><p><a href="#sizes">See the tee size chart</a></p></details>
+          <div class="buy"><p class="price">$33.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4644537348" rel="noopener noreferrer" aria-label="Buy Grouchy Black Cat Tee on Etsy">Buy on Etsy</a></div>
         </div>
       </article>
       </div>
     </div>
   </section>
 
-  <section class="band gal">
+  <section id="galentine" class="band gal">
     <div class="wrap">
       <h2>Galentine's Club</h2>
-      <p class="sub">Besties. Coffee. Zero drama. No need to wait for Galentine's Day.</p>
+      <p class="sub">Besties. Coffee. Zero drama. Galentine's Day is February 13.</p>
       <div class="grid two">
-      <article class="card">
-        <a class="shot" href="https://www.etsy.com/listing/4649313052" rel="noopener noreferrer"><img src="galentine-mug.jpg" alt="White coffee mug with a Galentine's Day badge: Besties. Coffee. Zero drama." loading="lazy" width="800" height="800"><img class="swap" src="galentine-mug-2.jpg" alt="" loading="lazy" width="800" height="800"></a>
+      <article class="card" id="galentine-mug">
+        <div class="shots"><a class="strip" href="https://www.etsy.com/listing/4649313052" rel="noopener noreferrer"><img src="galentine-mug.jpg" alt="White coffee mug with a Galentine's Day badge: Besties. Coffee. Zero drama." loading="lazy" width="800" height="800"><img src="galentine-mug-2.jpg" alt="The Galentine's mug on a picnic blanket with strawberries" loading="lazy" width="800" height="800"><img src="galentine-mug-3.jpg" alt="The Galentine's mug on a party table with pink balloons" loading="lazy" width="800" height="800"><img src="galentine-mug-4.jpg" alt="The Galentine's mug at brunch with tulips and donuts" loading="lazy" width="800" height="800"></a></div>
         <div class="body">
           <h3>Galentine's Day Mug</h3>
           <p>&ldquo;Besties. Coffee. Zero drama.&rdquo; A gift for your favorite person.</p>
-          <div class="buy"><p class="price">$24.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4649313052" rel="noopener noreferrer" aria-label="View Galentine's Day Mug on Etsy">View on Etsy</a></div>
+          <details><summary>Sizes &amp; details</summary><ul><li>White ceramic</li><li>11 oz $24.99, 15 oz $26.99</li><li>Microwave and dishwasher safe</li></ul></details>
+          <div class="buy"><p class="price">$24.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4649313052" rel="noopener noreferrer" aria-label="Buy Galentine's Day Mug on Etsy">Buy on Etsy</a></div>
         </div>
       </article>
-      <article class="card">
-        <a class="shot" href="https://www.etsy.com/listing/4644546417" rel="noopener noreferrer"><img src="galentine-tee.jpg" alt="Black t-shirt with a pink Galentine's Day badge" loading="lazy" width="800" height="800"><img class="swap" src="galentine-tee-2.jpg" alt="" loading="lazy" width="800" height="800"></a>
+      <article class="card" id="galentine-tee">
+        <div class="shots"><a class="strip" href="https://www.etsy.com/listing/4644546417" rel="noopener noreferrer"><img src="galentine-tee.jpg" alt="Black t-shirt with a pink Galentine's Day badge" loading="lazy" width="800" height="800"><img src="galentine-tee-2.jpg" alt="White t-shirt with the pink Galentine's Day badge" loading="lazy" width="800" height="800"><img src="galentine-tee-3.jpg" alt="A woman wearing the white Galentine's Day tee" loading="lazy" width="800" height="800"></a></div>
         <div class="body">
           <h3>Galentine's Day Tee</h3>
-          <p>Matching-friends energy for girls' night, brunch or the office. In white, ash or black.</p>
-          <div class="buy"><p class="price">$33.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4644546417" rel="noopener noreferrer" aria-label="View Galentine's Day Tee on Etsy">View on Etsy</a></div>
+          <p>Matching-friends energy for girls' night, brunch or the office.</p>
+          <details><summary>Sizes &amp; details</summary><ul><li>White S to 3XL, black S to 4XL, ash in some sizes</li><li>All one price</li><li>Bella+Canvas 3001, unisex crewneck</li><li>Machine wash cold, tumble dry low</li></ul><p><a href="#sizes">See the tee size chart</a></p></details>
+          <div class="buy"><p class="price">$33.99<span>free US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4644546417" rel="noopener noreferrer" aria-label="Buy Galentine's Day Tee on Etsy">Buy on Etsy</a></div>
         </div>
       </article>
       </div>
-      <p class="center"><a class="btn" href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">See everything on Etsy</a></p>
+    </div>
+  </section>
+
+  <section id="love" class="band love">
+    <div class="wrap">
+      <h2>Your Love Story, in a Book</h2>
+      <p class="sub">A hardcover made from your own photos.</p>
+      <div class="feature">
+      <div class="grid">
+      <article class="card" id="photo-book">
+        <div class="shots"><a class="strip" href="https://www.etsy.com/listing/4651508013" rel="noopener noreferrer"><img src="photo-book.jpg" alt="Hardcover photo book titled Our Love Story with a couple's photo on the cover" loading="lazy" width="800" height="800"><img src="photo-book-2.jpg" alt="The photo book in a gift box with red ribbon and roses" loading="lazy" width="800" height="800"><img src="photo-book-3.jpg" alt="Two inside pages filled edge to edge with couple photos" loading="lazy" width="800" height="800"><img src="photo-book-4.jpg" alt="A woman on a sofa holding the finished photo book" loading="lazy" width="800" height="800"></a></div>
+        <div class="body">
+          <h3>Personalized Couples Photo Book</h3>
+          <p>Your names, your year and up to 10 of your photos, in a hardcover they can keep on the shelf.</p>
+          <details><summary>Sizes &amp; details</summary><ul><li>Hardcover, 11 x 8.5 inches, landscape</li><li>24 pages: your photos on up to 9 of them, the rest left blank for you to fill in</li><li>Glossy or matte cover, same price</li><li>Printed in the USA</li></ul></details>
+          <div class="buy"><p class="price">$39.99<span>plus $6.19 US shipping</span></p><a class="btn small" href="https://www.etsy.com/listing/4651508013" rel="noopener noreferrer" aria-label="Buy Personalized Couples Photo Book on Etsy">Buy on Etsy</a></div>
+        </div>
+      </article>
+      </div>
+      <div class="steps">
+        <h3>How to make yours</h3>
+        <ol>
+          <li><strong>Pick a cover finish.</strong> Glossy or matte.</li>
+          <li><strong>Type your names and year.</strong> They print on the front, exactly as you type them.</li>
+          <li><strong>Upload your photos.</strong> Cover photo first, then up to 9 more for the inside pages.</li>
+          <li><strong>We print it just for you.</strong> You do all of this on the Etsy page when you order.</li>
+        </ol>
+        <p>Large, clear JPG or PNG photos print best. A wide photo fits the cover best.</p>
+      </div>
+      </div>
+      <p class="center"><a class="btn" href="https://mugnmaple.etsy.com/" rel="noopener noreferrer">See everything on Etsy</a></p>
     </div>
   </section>
 
@@ -159,7 +331,7 @@
         <div>
           <h3>Your photo, as a heart puzzle</h3>
           <p>253 pieces and a gift box. This one is coming soon, so you can't order it yet.</p>
-          <ul class="picks"><li><a href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">Visit the Etsy shop</a></li></ul>
+          <ul class="picks"><li><a href="https://mugnmaple.etsy.com/" rel="noopener noreferrer">Visit the Etsy shop</a></li></ul>
         </div>
       </li>
     </ul>
@@ -172,20 +344,24 @@
     <p>We're new, we're growing, and we read every message. Questions about an order? Message us through the Etsy shop.</p>
   </section>
 
-  <section id="honest" class="honest">
-    <h2>Good to know</h2>
-    <ul>
-      <li><strong>Our ideas, made with AI help.</strong> The inspiration and ideas behind our designs are original to us. The grouchy black cat artwork was created with AI tools. The Galentine's Day badge is original typography. Some lifestyle photos, and the couple in our sample photo book, were also made with AI. Emma and Jack, the couple in our shorts, are made-up characters created with AI, not real customers.</li>
-      <li><strong>Made to order.</strong> Items are printed after you order through our print partner, so allow time for production and shipping.</li>
-      <li><strong>No fake reviews.</strong> We're a new shop. Any review you see on Etsy came from a real customer, and we'll never pay for or invent one.</li>
-      <li><strong>Buy safely on Etsy.</strong> This site doesn't take payments or collect any personal information. All checkout, returns and support go through Etsy.</li>
-    </ul>
+  <section id="questions" class="honest">
+    <h2>Questions, answered</h2>
+    <details open><summary>When will my order arrive?</summary><p>Everything is printed after you order. Mugs and photo books usually take 2 to 5 business days to make, and tees 3 to 5. US delivery then usually takes 2 to 5 more. Etsy shows the estimated date before you pay.</p></details>
+    <details><summary>How much is shipping?</summary><p>Mugs and tees ship free in the US. The photo book is $6.19 to ship in the US. Etsy shows the cost for other countries at checkout.</p></details>
+    <details><summary>Can I return it?</summary><p>Yes. The shop accepts returns and exchanges within 30 days of delivery, and they're handled through Etsy. Check the return details on the listing before you order.</p></details>
+    <details id="sizes"><summary>Which tee size should I get?</summary>
+      <p>The tees are unisex. Measure a shirt you like laid flat, and go up a size for a relaxed fit.</p>
+      <table><thead><tr><th scope="col">Size</th><th scope="col">Width</th><th scope="col">Length</th></tr></thead><tbody><tr><th scope="row">S</th><td>18 in</td><td>28 in</td></tr><tr><th scope="row">M</th><td>20 in</td><td>29 in</td></tr><tr><th scope="row">L</th><td>22 in</td><td>30 in</td></tr><tr><th scope="row">XL</th><td>24 in</td><td>31 in</td></tr><tr><th scope="row">2XL</th><td>26 in</td><td>32 in</td></tr><tr><th scope="row">3XL</th><td>28 in</td><td>33 in</td></tr><tr><th scope="row">4XL</th><td>30 in</td><td>34 in</td></tr></tbody></table>
+      <p>Measurements can vary by up to 1.5 inches. 4XL is only for the black Galentine's tee.</p></details>
+    <details><summary>Is it safe to buy?</summary><p>You pay on Etsy, never here. This site doesn't take payments or collect any personal information. All checkout, returns and support go through Etsy.</p></details>
+    <details><summary>Do you have reviews?</summary><p>We're a new shop. Any review you see on Etsy came from a real customer, and we'll never pay for or invent one.</p></details>
+    <p class="ai"><strong>Our ideas, made with AI help.</strong> The inspiration and ideas behind our designs are original to us. The grouchy black cat artwork was created with AI tools. The Galentine's Day badge is original typography. Some lifestyle photos, including people in them, and the couple in our sample photo book, were also made with AI. Emma and Jack, the couple in our shorts, are made-up characters created with AI, not real customers.</p>
   </section>
 
   <section id="follow" class="follow">
     <h2>Follow along</h2>
     <p>
-      <a class="btn ghost" href="https://www.etsy.com/shop/MugNMaple" rel="noopener noreferrer">Etsy</a>
+      <a class="btn ghost" href="https://mugnmaple.etsy.com/" rel="noopener noreferrer">Etsy</a>
       <a class="btn ghost" href="https://www.pinterest.com/mugnmaplesupport/" rel="noopener noreferrer">Pinterest</a>
       <a class="btn ghost" href="https://www.instagram.com/mugnmapleofficial/" rel="noopener noreferrer">Instagram</a>
       <a class="btn ghost" href="https://www.tiktok.com/@mugnmapleofficial" rel="noopener noreferrer">TikTok</a>
@@ -196,7 +372,7 @@
 </main>
 
 <footer>
-  <p>&copy; 2026 MugNMaple. All rights reserved &middot; Sold on Etsy &middot; No tracking, no cookies on this site.</p>
+  <p>&copy; 2027 MugNMaple. All rights reserved &middot; Sold on Etsy &middot; No tracking, no cookies on this site.</p>
 </footer>
 
 <dialog class="player" aria-labelledby="player-title">
