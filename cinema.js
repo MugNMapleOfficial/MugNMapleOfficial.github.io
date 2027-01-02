@@ -5,7 +5,9 @@
   var screens = [].slice.call(document.querySelectorAll('.screen[data-video]'));
   var toggles = [].slice.call(document.querySelectorAll('.motion:not(.close)'));
   var player = document.querySelector('.player');
-  var playing = !calm;
+  // No autoplay for people who ask for less motion or less data.
+  var saver = navigator.connection && navigator.connection.saveData;
+  var playing = !calm && !saver;
   var visible = new Set();
 
   // Silent clips load only when they are about to be seen, and stop when they leave.
